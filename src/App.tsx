@@ -225,7 +225,7 @@ function SupportQrBox() {
       <p className="support-title">Apoie a criadora com qualquer valor!</p>
       {!imgFailed ? (
         <img
-          src="/pix-qr.png"
+          src={`${import.meta.env.BASE_URL}pix-qr.png`}
           alt="QR Code Pix para apoiar Paula Yukari do Prado"
           className="pix-qr-img"
           onError={() => setImgFailed(true)}
